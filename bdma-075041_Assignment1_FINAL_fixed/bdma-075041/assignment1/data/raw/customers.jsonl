@@ -1,0 +1,308 @@
+{"customer_id":"C0001","name":"Rohan Chopra","email":"rohan.chopra1@example.com","city":"Kolkata","state":"West Bengal","segment":"consumer","signup_date":"2025-08-29"}
+{"customer_id":"C0002","name":"Zoya Nair","email":"zoya.nair2@example.com","city":"Bengaluru","state":"Karnataka","segment":"consumer","signup_date":"2026-01-17"}
+{"customer_id":"C0003","name":"Ananya Iyer","email":"ananya.iyer3@example.com","city":"Bengaluru","state":"Karnataka","segment":"consumer","signup_date":"2024-04-09"}
+{"customer_id":"C0004","name":"Sana Kapoor","email":"sana.kapoor4@example.com","city":"Bengaluru","state":"Karnataka","segment":"consumer","signup_date":"2025-01-03"}
+{"customer_id":"C0005","name":"Neel Mehta","email":"neel.mehta5@example.com","city":"Bengaluru","state":"Karnataka","segment":"consumer","signup_date":"2024-08-10"}
+{"customer_id":"C0006","name":"Isha Das","email":"isha.das6@example.com","city":"Bengaluru","state":"Karnataka","segment":"consumer","signup_date":"2024-11-12"}
+{"customer_id":"C0007","name":"Dev Bose","email":"dev.bose7@example.com","city":"Kolkata","state":"West Bengal","segment":"consumer","signup_date":"2024-03-03"}
+{"customer_id":"C0008","name":"Vikram Das","email":"vikram.das8@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2025-04-25"}
+{"customer_id":"C0009","name":"Nisha Bose","email":"nisha.bose9@example.com","city":"Kolkata","state":"West Bengal","segment":"consumer","signup_date":"2025-02-13"}
+{"customer_id":"C0010","name":"Vikram Joshi","email":"vikram.joshi10@example.com","city":"gurugram","state":"Haryana","segment":"business","signup_date":"2026-03-19"}
+{"customer_id":"C0011","name":"Priya Sen","email":"priya.sen11@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer ","signup_date":"2024-01-13"}
+{"customer_id":"C0012","name":"Priya Rao","email":"priya.rao12@example.com","city":"Gurugram","state":"Haryana","segment":"consumer","signup_date":"18/01/2026"}
+{"customer_id":"C0013","name":"Imran Singh","email":"imran.singh13@example.com","city":"Mumbai","state":"Maharashtra","segment":"consumer","signup_date":"02/02/2026"}
+{"customer_id":"C0014","name":"Ananya Sharma","email":"ananya.sharma14@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2024-02-03"}
+{"customer_id":"C0015","name":"Sana Iyer","email":"sana.iyer15@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2025-03-01"}
+{"customer_id":"C0016","name":"Rahul Singh","email":"rahul.singh16@example.com","city":"Hyderabad","state":"Telangana","segment":"consumer","signup_date":"2024-04-20"}
+{"customer_id":"C0017","name":"Nisha Sharma","email":"nisha.sharma17@example.com","city":"Pune","state":"Maharashtra","segment":"consumer","signup_date":"2024-10-03"}
+{"customer_id":"C0018","name":"Sana Das","email":"sana.das18@example.com","city":"Hyderabad","state":"Telangana","segment":"consumer","signup_date":"2024-05-06"}
+{"customer_id":"C0019","name":"Tara Singh","email":"tara.singh19@example.com","city":"Bengaluru","state":"Karnataka","segment":"consumer","signup_date":"2025-06-13"}
+{"customer_id":"C0020","name":"Nisha Patel","email":"nisha.patel20@example.com","city":"Gurugram","state":"Haryana","segment":"consumer","signup_date":"2026-02-25"}
+{"customer_id":"C0021","name":"Pooja Patel","email":"pooja.patel21@example.com","city":"Pune","state":"Maharashtra","segment":"business","signup_date":"2026-05-15"}
+{"customer_id":"C0022","name":"Ananya Rao","email":"ananya.rao22@example.com","city":"Mumbai","state":"Maharashtra","segment":"consumer","signup_date":"2025-02-13"}
+{"customer_id":"C0023","name":"Pooja Das","email":"pooja.das23@example.com","city":"Gurugram","state":"Haryana","segment":"business","signup_date":"2024-01-08"}
+{"customer_id":"C0024","name":"Meera Sharma","email":"meera.sharma24@example.com","city":"Kolkata","state":"West Bengal","segment":"consumer","signup_date":"2024-04-23"}
+{"customer_id":"C0025","name":"Imran Rao","email":"imran.rao25@example.com","city":"Hyderabad","state":"Telangana","segment":"consumer","signup_date":"2025-12-01"}
+{"customer_id":"C0026","name":"Aarav Malik","email":"aarav.malik26@example.com","city":"Mumbai","state":"Maharashtra","segment":"consumer","signup_date":"2025-11-12"}
+{"customer_id":"C0027","name":"Diya Rao","email":"diya.rao27@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2025-12-20"}
+{"customer_id":"C0028","name":"Meera Reddy","email":"meera.reddy28@example.com","city":"Gurugram","state":"Haryana","segment":"consumer","signup_date":"2025-11-12"}
+{"customer_id":"C0029","name":"Dev Bose","email":"dev.bose29@example.com","city":"Hyderabad","state":"Telangana","segment":"business","signup_date":"2024-05-02"}
+{"customer_id":"C0030","name":"Ananya Reddy","email":"ananya.reddy30@example.com","city":"kolkata","state":"West Bengal","segment":"business","signup_date":"2024-04-30"}
+{"customer_id":"C0031","name":"Arjun Malik","email":"","city":"Hyderabad","state":"Telangana","segment":"consumer","signup_date":"2024-09-17"}
+{"customer_id":"C0032","name":"Tara Nair","email":"tara.nair32@example.com","city":"Delhi","state":"Delhi","segment":"consumer","signup_date":"2025-11-07"}
+{"customer_id":"C0033","name":"Aarav Sharma","email":"aarav.sharma33@example.com","city":"Pune","state":"Maharashtra","segment":"consumer","signup_date":"2025-07-16"}
+{"customer_id":"C0034","name":"Karan Khan","city":"Bengaluru","state":"Karnataka","segment":"business","signup_date":"2026-04-10"}
+{"customer_id":"C0035","name":"Tara Sen","email":"tara.sen35@example.com","city":"Delhi","state":"Delhi","segment":"consumer","signup_date":"2026-02-04"}
+{"customer_id":"C0036","name":"Vikram Patel","email":"vikram.patel36@example.com","city":"Bengaluru","state":"Karnataka","segment":"business","signup_date":"2026-05-13"}
+{"customer_id":"C0037","name":"Tara Gupta","email":"tara.gupta37@example.com","city":"Gurugram","state":"Haryana","segment":"consumer","signup_date":"2024-06-01"}
+{"customer_id":"C0038","name":"Rahul Joshi","email":"rahul.joshi38@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2024-08-12"}
+{"customer_id":"C0039","name":"Ananya Sharma","email":"ananya.sharma39@example.com","city":"Delhi","state":"Delhi","segment":"business","signup_date":"2024-07-15"}
+{"customer_id":"C0040","name":"Arjun Chopra","email":"arjun.chopra40@example.com","city":"Kolkata","state":"West Bengal","segment":"consumer ","signup_date":"2024-08-24"}
+{"customer_id":"C0041","name":"Tara Sharma","email":"tara.sharma41@example.com","city":"Gurugram","state":"Haryana","segment":"CONSUMER","signup_date":"2024-05-11"}
+{"customer_id":"C0042","name":"Meera Bhat","email":"meera.bhat42@example.com","city":"Kolkata","state":"West Bengal","segment":"consumer","signup_date":"2025-03-28"}
+{"customer_id":"C0043","name":"Rohan Rao","email":"rohan.rao43@example.com","city":"Hyderabad","state":"Telangana","segment":"consumer","signup_date":"2024-01-24"}
+{"customer_id":"C0044","name":"Karan Joshi","email":"karan.joshi44@example.com","city":"Kolkata","state":"West Bengal","segment":"consumer ","signup_date":"2026-02-01"}
+{"customer_id":"C0045","name":"Kabir Verma","email":"kabir.verma45@example.com","city":"Pune","state":"Maharashtra","segment":"consumer","signup_date":"2025-03-30"}
+{"customer_id":"C0046","name":"Sana Gupta","email":"sana.gupta46@example.com","city":"Gurugram","state":"Haryana","segment":"consumer","signup_date":"2026-06-20"}
+{"customer_id":"C0047","name":"Sana Rao","email":"sana.rao47@example.com","city":"Mumbai","state":"Maharashtra","segment":"business","signup_date":"2025-12-29"}
+{"customer_id":"C0048","name":"Kabir Sen","city":"Kolkata","state":"West Bengal","segment":"business","signup_date":"2026-06-28"}
+{"customer_id":"C0049","name":"Dev Mehta","email":"dev.mehta49@example.com","city":"Hyderabad","state":"Telangana","segment":"consumer","signup_date":"2024-01-18"}
+{"customer_id":"C0050","name":"Nisha Menon","email":"nisha.menon50@example.com","city":"Gurugram","state":"Haryana","segment":"business","signup_date":"2025-12-18"}
+{"customer_id":"C0051","name":"Isha Khan","email":"isha.khan51@example.com","city":"Bengaluru","state":"Karnataka","segment":"consumer","signup_date":"2024-08-26"}
+{"customer_id":"C0052","name":"Imran Gupta","email":"imran.gupta52@example.com","city":"Hyderabad","state":"Telangana","segment":"consumer","signup_date":"2024-06-17"}
+{"customer_id":"C0053","name":"Diya Iyer","email":"diya.iyer53@example.com","city":"Mumbai","state":"Maharashtra","segment":"business","signup_date":"2024-08-27"}
+{"customer_id":"C0054","name":"Nisha Gupta","email":"nisha.gupta54@example.com","city":"Mumbai","state":"Maharashtra","segment":"consumer","signup_date":"2024-06-04"}
+{"customer_id":"C0055","name":"Dev Chopra","email":"dev.chopra55@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2025-03-25"}
+{"customer_id":"C0056","name":"Imran Khan","email":"imran.khan56@example.com","city":"Pune","state":"Maharashtra","segment":"consumer","signup_date":"2025-01-02"}
+{"customer_id":"C0057","name":"Diya Bose","email":"diya.bose57@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"11/04/2025"}
+{"customer_id":"C0058","name":"Isha Das","email":"isha.das58@example.com","city":"Mumbai","state":"Maharashtra","segment":"consumer","signup_date":"2026-04-05"}
+{"customer_id":"C0059","name":"Vikram Mehta","email":"vikram.mehta59@example.com","city":"Delhi","state":"Delhi","segment":"consumer","signup_date":"2025-03-25"}
+{"customer_id":"C0060","name":"Meera Sen","email":"meera.sen60@example.com","city":"Mumbai","state":"Maharashtra","segment":"consumer","signup_date":"2025-08-08"}
+{"customer_id":"C0061","name":"Rahul Das","email":"rahul.das61@example.com","city":"Hyderabad","state":"Telangana","segment":"consumer","signup_date":"2024-08-16"}
+{"customer_id":"C0062","name":"Aarav Sharma","email":"aarav.sharma62@example.com","city":"Kolkata","state":"West Bengal","segment":"consumer","signup_date":"2025-08-14"}
+{"customer_id":"C0063","name":"Meera Kapoor","email":"meera.kapoor63@example.com","city":"Bengaluru","state":"Karnataka","segment":"business","signup_date":"2025-10-10"}
+{"customer_id":"C0064","name":"Pooja Sharma","email":"pooja.sharma64@example.com","city":"Hyderabad","state":"Telangana","segment":"consumer","signup_date":"2026-01-27"}
+{"customer_id":"C0065","name":"Nisha Mehta","email":"nisha.mehta65@example.com","city":"Gurugram","state":"Haryana","segment":"consumer","signup_date":"2024-08-01"}
+{"customer_id":"C0066","name":"Aarav Patel","email":"aarav.patel66@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2025-11-01"}
+{"customer_id":"C0067","name":"Pooja Verma","email":"pooja.verma67@example.com","city":"Bengaluru","state":"Karnataka","segment":"consumer","signup_date":"2024-12-22"}
+{"customer_id":"C0068","name":"Arjun Joshi","email":"arjun.joshi68@example.com","city":"Hyderabad","state":"Telangana","segment":"consumer","signup_date":"2025-02-02"}
+{"customer_id":"C0069","name":"Aarav Singh","email":"aarav.singh69@example.com","city":"Pune","state":"Maharashtra","segment":"business","signup_date":"2024-09-02"}
+{"customer_id":"C0070","name":"Pooja Chopra","email":"pooja.chopra70@example.com","city":"Pune","state":"Maharashtra","segment":"consumer","signup_date":"2025-12-11"}
+{"customer_id":"C0071","name":"Isha Khan","city":"Chennai","state":"Tamil Nadu","segment":"business","signup_date":"2024-01-09"}
+{"customer_id":"C0072","name":"Neel Gupta","email":"neel.gupta72@example.com","city":"pune","state":"Maharashtra","segment":"consumer","signup_date":"2026-03-07"}
+{"customer_id":"C0073","name":"Karan Chopra","email":"karan.chopra73@example.com","city":"Pune","state":"Maharashtra","segment":"consumer","signup_date":"2025-06-08"}
+{"customer_id":"C0074","name":"Meera Malik","email":"meera.malik74@example.com","city":"Kolkata","state":"West Bengal","segment":"consumer","signup_date":"2024-07-14"}
+{"customer_id":"C0075","name":"Sana Kapoor","email":"sana.kapoor75@example.com","city":"PUNE","state":"Maharashtra","segment":"consumer","signup_date":"2024-03-13"}
+{"customer_id":"C0076","name":"Dev Rao","email":"dev.rao76@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2024-09-05"}
+{"customer_id":"C0077","name":"Dev Verma","email":"dev.verma77@example.com","city":"Gurugram","state":"Haryana","segment":"consumer","signup_date":"2024-03-05"}
+{"customer_id":"C0078","name":"Nisha Menon","email":"nisha.menon78@example.com","city":"Bengaluru","state":"Karnataka","segment":"consumer","signup_date":"2025-08-17"}
+{"customer_id":"C0079","name":"Imran Rao","email":"imran.rao79@example.com","city":"Delhi","state":"Delhi","segment":"consumer","signup_date":"2025-12-11"}
+{"customer_id":"C0080","name":"Arjun Rao","email":"arjun.rao80@example.com","city":"Hyderabad","state":"Telangana","segment":"consumer","signup_date":"2026-03-30"}
+{"customer_id":"C0081","name":"Kabir Verma","email":"kabir.verma81@example.com","city":"Kolkata","state":"West Bengal","segment":"business","signup_date":"2026-06-03"}
+{"customer_id":"C0082","name":"Rahul Kapoor","email":"rahul.kapoor82@example.com","city":"Delhi","state":"Delhi","segment":"consumer","signup_date":"2024-10-11"}
+{"customer_id":"C0083","name":"Karan Verma","email":"karan.verma83@example.com","city":"Mumbai","state":"Maharashtra","segment":"consumer","signup_date":"2024-01-04"}
+{"customer_id":"C0084","name":"Zoya Menon","email":"zoya.menon84@example.com","city":"Bengaluru","state":"Karnataka","segment":"consumer","signup_date":"2025-07-30"}
+{"customer_id":"C0085","name":"Vikram Verma","email":"vikram.verma85@example.com","city":"Mumbai","state":"Maharashtra","segment":"consumer","signup_date":"2024-07-26"}
+{"customer_id":"C0086","name":"Pooja Patel","email":"pooja.patel86@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2026-05-24"}
+{"customer_id":"C0087","name":"Diya Reddy","email":"diya.reddy87@example.com","city":"Kolkata","state":"West Bengal","segment":"consumer","signup_date":"2025-10-10"}
+{"customer_id":"C0088","name":"Tara Gupta","email":"tara.gupta88@example.com","city":"Kolkata","state":"West Bengal","segment":"consumer","signup_date":"2026-03-29"}
+{"customer_id":"C0089","name":"Vikram Singh","email":"vikram.singh89@example.com","city":"Delhi","state":"Delhi","segment":"consumer","signup_date":"2025-10-17"}
+{"customer_id":"C0090","name":"Rahul Joshi","email":"rahul.joshi90@example.com","city":"Mumbai","state":"Maharashtra","segment":"CONSUMER","signup_date":"2026-05-04"}
+{"customer_id":"C0091","name":"Karan Khan","email":"karan.khan91@example.com","city":"Pune","state":"Maharashtra","segment":"consumer","signup_date":"2025-11-17"}
+{"customer_id":"C0092","name":"Isha Bose","email":"isha.bose92@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"17/10/2024"}
+{"customer_id":"C0093","name":"Ananya Iyer","email":"ananya.iyer93@example.com","city":"Hyderabad","state":"Telangana","segment":"CONSUMER","signup_date":"2024-08-01"}
+{"customer_id":"C0094","name":"Rahul Rao","email":"rahul.rao94@example.com","city":"Hyderabad","state":"Telangana","segment":"consumer","signup_date":"2025-07-05"}
+{"customer_id":"C0095","name":"Pooja Iyer","email":"pooja.iyer95@example.com","city":"Gurugram","state":"Haryana","segment":"business","signup_date":"28/06/2025"}
+{"customer_id":"C0096","name":"Arjun Nair","email":"arjun.nair96@example.com","city":"Gurugram","state":"Haryana","segment":"business","signup_date":"2024-09-21"}
+{"customer_id":"C0097","name":"Ananya Verma","city":"Gurugram","state":"Haryana","segment":"business","signup_date":"2024-08-02"}
+{"customer_id":"C0098","name":"Rahul Sharma","email":"rahul.sharma98@example.com","city":"Kolkata","state":"West Bengal","segment":"consumer","signup_date":"26/12/2024"}
+{"customer_id":"C0099","name":"Diya Sharma","email":"diya.sharma99@example.com","city":"Kolkata","state":"West Bengal","segment":"consumer","signup_date":"2026-03-24"}
+{"customer_id":"C0100","name":"Pooja Singh","email":"pooja.singh100@example.com","city":"New Delhi","state":"Delhi","segment":"consumer","signup_date":"2024-12-19"}
+{"customer_id":"C0101","name":"Aarav Bhat","email":"aarav.bhat101@example.com","city":"Pune","state":"Maharashtra","segment":"consumer","signup_date":"2025-04-23"}
+{"customer_id":"C0102","name":"Arjun Patel","email":"arjun.patel102@example.com","city":"Delhi","state":"Delhi","segment":"consumer","signup_date":"2025-07-29"}
+{"customer_id":"C0103","name":"Nisha Kapoor","email":"nisha.kapoor103@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2026-06-08"}
+{"customer_id":"C0104","name":"Nisha Verma","email":"nisha.verma104@example.com","city":"Kolkata","state":"West Bengal","segment":"consumer","signup_date":"2026-06-28"}
+{"customer_id":"C0105","name":"Kabir Malik","email":"kabir.malik105@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2024-08-17"}
+{"customer_id":"C0106","name":"Neel Sen","email":"neel.sen106@example.com","city":"Pune","state":"Maharashtra","segment":"business","signup_date":"2025-11-20"}
+{"customer_id":"C0107","name":"Arjun Verma","email":"arjun.verma107@example.com","city":"Pune","state":"Maharashtra","segment":"consumer","signup_date":"2026-01-25"}
+{"customer_id":"C0108","name":"Isha Menon","email":"isha.menon108@example.com","city":"Pune","state":"Maharashtra","segment":"consumer","signup_date":"2026-03-30"}
+{"customer_id":"C0109","name":"Vikram Gupta","email":"vikram.gupta109@example.com","city":"Delhi","state":"Delhi","segment":"business","signup_date":"2024-04-26"}
+{"customer_id":"C0110","name":"Isha Joshi","email":"isha.joshi110@example.com","city":" Mumbai ","state":"Maharashtra","segment":"consumer","signup_date":"2026-01-28"}
+{"customer_id":"C0111","name":"Isha Das","email":"isha.das111@example.com","city":"Kolkata","state":"West Bengal","segment":"consumer","signup_date":"2024-05-16"}
+{"customer_id":"C0112","name":"Vikram Menon","email":"vikram.menon112@example.com","city":"Pune","state":"Maharashtra","segment":"business","signup_date":"2025-11-14"}
+{"customer_id":"C0113","name":"Dev Iyer","email":"dev.iyer113@example.com","city":"Gurugram","state":"Haryana","segment":"consumer","signup_date":"2024-09-01"}
+{"customer_id":"C0114","name":"Aarav Verma","email":"aarav.verma114@example.com","city":"Hyderabad","state":"Telangana","segment":"consumer","signup_date":"2026-02-07"}
+{"customer_id":"C0115","name":"Ananya Malik","city":"Gurugram","state":"Haryana","segment":"consumer","signup_date":"2026-05-09"}
+{"customer_id":"C0116","name":"Dev Singh","email":"dev.singh116@example.com","city":"Pune","state":"Maharashtra","segment":"consumer","signup_date":"2024-07-25"}
+{"customer_id":"C0117","name":"Diya Patel","email":"diya.patel117@example.com","city":"Bengaluru","state":"Karnataka","segment":" business","signup_date":"2024-09-06"}
+{"customer_id":"C0118","name":"Meera Verma","email":"meera.verma118@example.com","city":"Kolkata","state":"West Bengal","segment":"consumer","signup_date":"2024-11-20"}
+{"customer_id":"C0119","name":"Zoya Singh","email":"zoya.singh119@example.com","city":"chennai","state":"Tamil Nadu","segment":"business","signup_date":"2025-06-23"}
+{"customer_id":"C0120","name":"Vikram Bhat","email":"vikram.bhat120@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2026-05-20"}
+{"customer_id":"C0121","name":"Diya Patel","email":"diya.patel121@example.com","city":"Gurugram","state":"Haryana","segment":"business","signup_date":"2026-06-21"}
+{"customer_id":"C0122","name":"Vikram Verma","email":"vikram.verma122@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2025-06-19"}
+{"customer_id":"C0123","name":"Zoya Bose","email":"zoya.bose123@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2026-01-01"}
+{"customer_id":"C0124","name":"Diya Chopra","email":"diya.chopra124@example.com","city":"Delhi","state":"Delhi","segment":"consumer","signup_date":"2025-11-06"}
+{"customer_id":"C0125","name":"Isha Khan","email":"isha.khan125@example.com","city":"Mumbai","state":"Maharashtra","segment":"business","signup_date":"2026-06-01"}
+{"customer_id":"C0126","name":"Vikram Rao","email":"vikram.rao126@example.com","city":"Delhi","state":"Delhi","segment":"consumer","signup_date":"2025-07-13"}
+{"customer_id":"C0127","name":"Sana Das","email":"sana.das127@example.com","city":"Bengaluru","state":"Karnataka","segment":"business","signup_date":"2025-04-07"}
+{"customer_id":"C0128","name":"Meera Patel","email":"meera.patel128@example.com","city":"Gurugram","state":"Haryana","segment":"consumer","signup_date":"2026-06-07"}
+{"customer_id":"C0129","name":"Ananya Chopra","email":"ananya.chopra129@example.com","city":"Pune","state":"Maharashtra","segment":"consumer","signup_date":"2024-03-25"}
+{"customer_id":"C0130","name":"Nisha Kapoor","email":"nisha.kapoor130@example.com","city":"Delhi","state":"Delhi","segment":"consumer","signup_date":"2024-08-26"}
+{"customer_id":"C0131","name":"Priya Sen","email":"priya.sen131@example.com","city":"Hyderabad","state":"Telangana","segment":"business","signup_date":"2024-06-28"}
+{"customer_id":"C0132","name":"Arjun Khan","email":"arjun.khan132@example.com","city":"Bengaluru","state":"Karnataka","segment":"business","signup_date":"2025-08-31"}
+{"customer_id":"C0133","name":"Sana Bhat","email":"","city":"Mumbai","state":"Maharashtra","segment":"consumer","signup_date":"2024-04-29"}
+{"customer_id":"C0134","name":"Pooja Khan","email":"pooja.khan134@example.com","city":"Bengaluru","state":"Karnataka","segment":"consumer","signup_date":"2025-04-28"}
+{"customer_id":"C0135","name":"Pooja Singh","email":"pooja.singh135@example.com","city":"Kolkata","state":"West Bengal","segment":"consumer","signup_date":"08/02/2024"}
+{"customer_id":"C0136","name":"Kabir Rao","email":"kabir.rao136@example.com","city":"Chennai","state":"Tamil Nadu","segment":"CONSUMER","signup_date":"2025-10-05"}
+{"customer_id":"C0137","name":"Priya Sharma","email":"priya.sharma137@example.com","city":"Delhi","state":"Delhi","segment":"consumer","signup_date":"2024-05-30"}
+{"customer_id":"C0138","name":"Diya Joshi","email":"diya.joshi138@example.com","city":"Bengaluru","state":"Karnataka","segment":"consumer","signup_date":"2024-01-06"}
+{"customer_id":"C0139","name":"Rahul Singh","email":"rahul.singh139@example.com","city":"Hyderabad","state":"Telangana","segment":"consumer","signup_date":"2024-01-26"}
+{"customer_id":"C0140","name":"Meera Sharma","city":"Hyderabad","state":"Telangana","segment":"consumer","signup_date":"2025-09-11"}
+{"customer_id":"C0141","name":"Rohan Joshi","email":"rohan.joshi141@example.com","city":"Delhi","state":"Delhi","segment":"consumer","signup_date":"2024-07-08"}
+{"customer_id":"C0142","name":"Tara Das","email":"tara.das142@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2024-01-15"}
+{"customer_id":"C0143","name":"Rohan Sen","email":"rohan.sen143@example.com","city":"Gurugram","state":"Haryana","segment":"consumer","signup_date":"04/05/2024"}
+{"customer_id":"C0144","name":"Rahul Kapoor","email":"","city":"Hyderabad","state":"Telangana","segment":"consumer","signup_date":"2026-06-09"}
+{"customer_id":"C0145","name":"Pooja Khan","email":"pooja.khan145@example.com","city":"Kolkata","state":"West Bengal","segment":"consumer","signup_date":"2026-04-24"}
+{"customer_id":"C0146","name":"Priya Singh","email":"priya.singh146@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2026-01-19"}
+{"customer_id":"C0147","name":"Diya Verma","email":"diya.verma147@example.com","city":"Gurugram","state":"Haryana","segment":"consumer","signup_date":"2024-06-07"}
+{"customer_id":"C0148","name":"Isha Iyer","email":"isha.iyer148@example.com","city":"Hyderabad","state":"Telangana","segment":"consumer","signup_date":"2025-06-09"}
+{"customer_id":"C0149","name":"Aarav Bhat","email":"aarav.bhat149@example.com","city":"Hyderabad","state":"Telangana","segment":"CONSUMER","signup_date":"2026-06-21"}
+{"customer_id":"C0150","name":"Sana Singh","email":"sana.singh150@example.com","city":"Kolkata","state":"West Bengal","segment":"business","signup_date":"2026-04-30"}
+{"customer_id":"C0151","name":"Tara Menon","email":"tara.menon151@example.com","city":"Mumbai","state":"Maharashtra","segment":"consumer","signup_date":"2025-08-19"}
+{"customer_id":"C0152","name":"Karan Singh","email":"karan.singh152@example.com","city":"Hyderabad","state":"Telangana","segment":"consumer","signup_date":"2024-09-30"}
+{"customer_id":"C0153","name":"Neel Das","email":"neel.das153@example.com","city":"MUMBAI","state":"Maharashtra","segment":"business","signup_date":"2025-08-23"}
+{"customer_id":"C0154","name":"Meera Sharma","email":"meera.sharma154@example.com","city":"Pune","state":"Maharashtra","segment":"business","signup_date":"2024-06-24"}
+{"customer_id":"C0155","name":"Rohan Sharma","email":"rohan.sharma155@example.com","city":"Kolkata","state":"West Bengal","segment":"business","signup_date":"2025-05-03"}
+{"customer_id":"C0156","name":"Imran Verma","email":"imran.verma156@example.com","city":"Gurugram","state":"Haryana","segment":"consumer","signup_date":"23/12/2025"}
+{"customer_id":"C0157","name":"Nisha Sharma","email":"nisha.sharma157@example.com","city":"Pune","state":"Maharashtra","segment":"consumer","signup_date":"2025-08-14"}
+{"customer_id":"C0158","name":"Meera Kapoor","email":"meera.kapoor158@example.com","city":"Bengaluru","state":"Karnataka","segment":"business","signup_date":"2026-02-06"}
+{"customer_id":"C0159","name":"Rohan Bhat","email":"rohan.bhat159@example.com","city":"Gurugram","state":"Haryana","segment":"consumer","signup_date":"2025-12-15"}
+{"customer_id":"C0160","name":"Arjun Chopra","email":"arjun.chopra160@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2025-08-16"}
+{"customer_id":"C0161","name":"Tara Kapoor","email":"tara.kapoor161@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2024-07-09"}
+{"customer_id":"C0162","name":"Rohan Nair","email":"rohan.nair162@example.com","city":"Delhi","state":"Delhi","segment":"consumer","signup_date":"2025-08-23"}
+{"customer_id":"C0163","name":"Diya Sharma","email":"diya.sharma163@example.com","city":"Delhi","state":"Delhi","segment":"business","signup_date":"2025-11-30"}
+{"customer_id":"C0164","name":"Zoya Bose","email":"zoya.bose164@example.com","city":"Chennai","state":"Tamil Nadu","segment":"business","signup_date":"2025-04-17"}
+{"customer_id":"C0165","name":"Karan Sen","email":"karan.sen165@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2026-03-28"}
+{"customer_id":"C0166","name":"Zoya Iyer","email":"zoya.iyer166@example.com","city":"mumbai","state":"Maharashtra","segment":"consumer","signup_date":"2024-02-05"}
+{"customer_id":"C0167","name":"Dev Joshi","email":"dev.joshi167@example.com","city":"Gurugram","state":"Haryana","segment":"consumer","signup_date":"2025-06-12"}
+{"customer_id":"C0168","name":"Tara Sharma","email":"tara.sharma168@example.com","city":"Gurugram","state":"Haryana","segment":"consumer","signup_date":"2025-11-04"}
+{"customer_id":"C0169","name":"Neel Reddy","email":"neel.reddy169@example.com","city":"Delhi","state":"Delhi","segment":"consumer","signup_date":"2024-07-12"}
+{"customer_id":"C0170","name":"Rohan Iyer","email":"rohan.iyer170@example.com","city":"Hyderabad","state":"Telangana","segment":"consumer","signup_date":"2024-12-27"}
+{"customer_id":"C0171","name":"Aarav Joshi","email":"aarav.joshi171@example.com","city":"Delhi","state":"Delhi","segment":"consumer","signup_date":"2025-02-03"}
+{"customer_id":"C0172","name":"Vikram Verma","email":"","city":"Delhi","state":"Delhi","segment":"business","signup_date":"2025-11-04"}
+{"customer_id":"C0173","name":"Sana Sharma","email":"sana.sharma173@example.com","city":"Mumbai","state":"Maharashtra","segment":"consumer","signup_date":"2025-02-16"}
+{"customer_id":"C0174","name":"Priya Singh","email":"priya.singh174@example.com","city":"Kolkata","state":"West Bengal","segment":"consumer","signup_date":"2026-04-17"}
+{"customer_id":"C0175","name":"Isha Menon","email":"isha.menon175@example.com","city":"mumbai","state":"Maharashtra","segment":"business","signup_date":"2024-09-15"}
+{"customer_id":"C0176","name":"Kabir Patel","email":"kabir.patel176@example.com","city":"Bengaluru","state":"Karnataka","segment":"consumer","signup_date":"07/12/2024"}
+{"customer_id":"C0177","name":"Karan Reddy","email":"","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2024-10-30"}
+{"customer_id":"C0178","name":"Vikram Patel","email":"vikram.patel178@example.com","city":"Hyderabad","state":"Telangana","segment":"business","signup_date":"2024-07-12"}
+{"customer_id":"C0179","name":"Aarav Patel","email":"aarav.patel179@example.com","city":"Gurugram","state":"Haryana","segment":"business","signup_date":"2024-04-19"}
+{"customer_id":"C0180","name":"Rahul Sharma","email":"rahul.sharma180@example.com","city":"Kolkata","state":"West Bengal","segment":"consumer","signup_date":"2025-02-11"}
+{"customer_id":"C0181","name":"Rahul Singh","email":"rahul.singh181@example.com","city":"CHENNAI","state":"Tamil Nadu","segment":"consumer","signup_date":"2024-10-15"}
+{"customer_id":"C0182","name":"Diya Verma","email":"diya.verma182@example.com","city":"Pune","state":"Maharashtra","segment":"consumer","signup_date":"2025-03-17"}
+{"customer_id":"C0183","name":"Ananya Chopra","email":"ananya.chopra183@example.com","city":"Delhi","state":"Delhi","segment":"business","signup_date":"2025-04-30"}
+{"customer_id":"C0184","name":"Diya Sen","email":"diya.sen184@example.com","city":"CHENNAI","state":"Tamil Nadu","segment":"consumer","signup_date":"2026-01-05"}
+{"customer_id":"C0185","name":"Sana Mehta","email":"sana.mehta185@example.com","city":"Kolkata","state":"West Bengal","segment":"consumer","signup_date":"2024-06-20"}
+{"customer_id":"C0186","name":"Pooja Sharma","email":"pooja.sharma186@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2024-12-30"}
+{"customer_id":"C0187","name":"Kabir Reddy","email":"kabir.reddy187@example.com","city":"PUNE","state":"Maharashtra","segment":"consumer","signup_date":"2026-01-26"}
+{"customer_id":"C0188","name":"Aarav Joshi","email":"aarav.joshi188@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2025-06-06"}
+{"customer_id":"C0189","name":"Arjun Bhat","email":"arjun.bhat189@example.com","city":"Gurugram","state":"Haryana","segment":" business","signup_date":"2026-04-12"}
+{"customer_id":"C0190","name":"Arjun Gupta","email":"arjun.gupta190@example.com","city":"Bengaluru","state":"Karnataka","segment":"consumer","signup_date":"2026-01-15"}
+{"customer_id":"C0191","name":"Diya Kapoor","email":"diya.kapoor191@example.com","city":"DELHI","state":"Delhi","segment":"consumer","signup_date":"2026-04-06"}
+{"customer_id":"C0192","name":"Neel Sen","email":"neel.sen192@example.com","city":"Delhi","state":"Delhi","segment":"consumer","signup_date":"2024-09-16"}
+{"customer_id":"C0193","name":"Isha Mehta","email":"isha.mehta193@example.com","city":"Pune","state":"Maharashtra","segment":"consumer","signup_date":"2024-03-15"}
+{"customer_id":"C0194","name":"Imran Sharma","email":"imran.sharma194@example.com","city":"Pune","state":"Maharashtra","segment":"business","signup_date":"2024-11-16"}
+{"customer_id":"C0195","name":"Tara Sen","email":"tara.sen195@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"24/04/2025"}
+{"customer_id":"C0196","name":"Sana Sen","city":"Bengaluru","state":"Karnataka","segment":"consumer","signup_date":"2025-10-09"}
+{"customer_id":"C0197","name":"Arjun Singh","email":"arjun.singh197@example.com","city":"Kolkata","state":"West Bengal","segment":"business","signup_date":"16/09/2024"}
+{"customer_id":"C0198","name":"Tara Rao","email":"tara.rao198@example.com","city":"Kolkata","state":"West Bengal","segment":"consumer","signup_date":"2024-04-19"}
+{"customer_id":"C0199","name":"Tara Das","email":"tara.das199@example.com","city":"Bengaluru","state":"Karnataka","segment":"business","signup_date":"2025-02-16"}
+{"customer_id":"C0200","name":"Meera Rao","email":"meera.rao200@example.com","city":"Bengaluru","state":"Karnataka","segment":"consumer","signup_date":"2024-12-06"}
+{"customer_id":"C0201","name":"Tara Das","email":"tara.das201@example.com","city":"Pune","state":"Maharashtra","segment":"consumer","signup_date":"14/04/2024"}
+{"customer_id":"C0202","name":"Rahul Gupta","email":"rahul.gupta202@example.com","city":"Hyderabad","state":"Telangana","segment":"business","signup_date":"2025-12-26"}
+{"customer_id":"C0203","name":"Vikram Gupta","email":"vikram.gupta203@example.com","city":"Gurugram","state":"Haryana","segment":"consumer","signup_date":"2025-10-16"}
+{"customer_id":"C0204","name":"Arjun Sen","email":"arjun.sen204@example.com","city":"Mumbai","state":"Maharashtra","segment":"consumer","signup_date":"2025-02-16"}
+{"customer_id":"C0205","name":"Zoya Joshi","email":"zoya.joshi205@example.com","city":"Gurugram","state":"Haryana","segment":"consumer","signup_date":"2025-11-05"}
+{"customer_id":"C0206","name":"Diya Khan","email":"diya.khan206@example.com","city":"Pune","state":"Maharashtra","segment":"business","signup_date":"2024-03-07"}
+{"customer_id":"C0207","name":"Sana Verma","email":"sana.verma207@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2025-01-10"}
+{"customer_id":"C0208","name":"Zoya Verma","email":"zoya.verma208@example.com","city":"Delhi","state":"Delhi","segment":"consumer","signup_date":"2024-09-04"}
+{"customer_id":"C0209","name":"Pooja Gupta","email":"pooja.gupta209@example.com","city":"Mumbai","state":"Maharashtra","segment":"consumer","signup_date":"2025-04-23"}
+{"customer_id":"C0210","name":"Diya Malik","email":"diya.malik210@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2024-09-06"}
+{"customer_id":"C0211","name":"Kabir Rao","email":"kabir.rao211@example.com","city":"Gurugram","state":"Haryana","segment":"consumer","signup_date":"2024-05-02"}
+{"customer_id":"C0212","name":"Meera Malik","email":"meera.malik212@example.com","city":"Mumbai","state":"Maharashtra","segment":"business","signup_date":"2026-03-22"}
+{"customer_id":"C0213","name":"Imran Kapoor","email":"imran.kapoor213@example.com","city":"Hyderabad","state":"Telangana","segment":"CONSUMER","signup_date":"2025-08-04"}
+{"customer_id":"C0214","name":"Meera Verma","email":"meera.verma214@example.com","city":"MUMBAI","state":"Maharashtra","segment":"consumer","signup_date":"2025-09-10"}
+{"customer_id":"C0215","name":"Diya Joshi","email":"diya.joshi215@example.com","city":"Mumbai","state":"Maharashtra","segment":"consumer","signup_date":"09/03/2024"}
+{"customer_id":"C0216","name":"Meera Sharma","email":"meera.sharma216@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2025-08-09"}
+{"customer_id":"C0217","name":"Arjun Gupta","email":"arjun.gupta217@example.com","city":"Bengaluru","state":"Karnataka","segment":"consumer","signup_date":"2024-02-09"}
+{"customer_id":"C0218","name":"Priya Bhat","email":"priya.bhat218@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2024-11-18"}
+{"customer_id":"C0219","name":"Nisha Sharma","email":"nisha.sharma219@example.com","city":"MUMBAI","state":"Maharashtra","segment":"consumer","signup_date":"2026-06-22"}
+{"customer_id":"C0220","name":"Sana Singh","email":"sana.singh220@example.com","city":"New Delhi","state":"Delhi","segment":"consumer","signup_date":"2025-07-01"}
+{"customer_id":"C0221","name":"Nisha Khan","email":"nisha.khan221@example.com","city":"CHENNAI","state":"Tamil Nadu","segment":"business","signup_date":"2024-12-31"}
+{"customer_id":"C0222","name":"Tara Sen","email":"tara.sen222@example.com","city":"Kolkata","state":"West Bengal","segment":"consumer","signup_date":"2025-04-30"}
+{"customer_id":"C0223","name":"Zoya Rao","email":"zoya.rao223@example.com","city":"Hyderabad","state":"Telangana","segment":"business","signup_date":"2026-05-16"}
+{"customer_id":"C0224","name":"Tara Singh","email":"tara.singh224@example.com","city":"Kolkata","state":"West Bengal","segment":"consumer","signup_date":"2024-04-19"}
+{"customer_id":"C0225","name":"Ananya Iyer","email":"ananya.iyer225@example.com","city":"Bengaluru","state":"Karnataka","segment":"consumer","signup_date":"01/12/2024"}
+{"customer_id":"C0226","name":"Kabir Malik","email":"kabir.malik226@example.com","city":"hyderabad","state":"Telangana","segment":"business","signup_date":"2025-12-12"}
+{"customer_id":"C0227","name":"Imran Singh","email":"imran.singh227@example.com","city":"KOLKATA","state":"West Bengal","segment":"consumer","signup_date":"2024-03-28"}
+{"customer_id":"C0228","name":"Arjun Reddy","email":"arjun.reddy228@example.com","city":"Kolkata","state":"West Bengal","segment":"consumer","signup_date":"2026-06-14"}
+{"customer_id":"C0229","name":"Tara Mehta","email":"tara.mehta229@example.com","city":"Delhi","state":"Delhi","segment":"business","signup_date":"2024-08-13"}
+{"customer_id":"C0230","name":"Nisha Malik","email":"nisha.malik230@example.com","city":"Bengaluru","state":"Karnataka","segment":"business","signup_date":"2024-05-22"}
+{"customer_id":"C0231","name":"Arjun Chopra","email":"arjun.chopra231@example.com","city":"Pune","state":"Maharashtra","segment":"consumer","signup_date":"2026-01-08"}
+{"customer_id":"C0232","name":"Zoya Patel","email":"zoya.patel232@example.com","city":"Chennai","state":"Tamil Nadu","segment":"business","signup_date":"2025-04-04"}
+{"customer_id":"C0233","name":"Tara Iyer","email":"tara.iyer233@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"13/06/2025"}
+{"customer_id":"C0234","name":"Priya Nair","email":"priya.nair234@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2025-12-02"}
+{"customer_id":"C0235","name":"Kabir Malik","email":"kabir.malik235@example.com","city":"Bengaluru","state":"Karnataka","segment":"consumer","signup_date":"2025-09-28"}
+{"customer_id":"C0236","name":"Priya Menon","email":"priya.menon236@example.com","city":"Kolkata","state":"West Bengal","segment":"consumer","signup_date":"2025-07-08"}
+{"customer_id":"C0237","name":"Dev Chopra","email":"dev.chopra237@example.com","city":"Hyderabad","state":"Telangana","segment":"consumer","signup_date":"2025-05-12"}
+{"customer_id":"C0238","name":"Neel Sharma","email":"neel.sharma238@example.com","city":"Delhi","state":"Delhi","segment":"consumer","signup_date":"2025-05-14"}
+{"customer_id":"C0239","name":"Ananya Khan","email":"ananya.khan239@example.com","city":"Gurugram","state":"Haryana","segment":"business","signup_date":"25/04/2024"}
+{"customer_id":"C0240","name":"Diya Bhat","email":"diya.bhat240@example.com","city":"Mumbai","state":"Maharashtra","segment":"business","signup_date":"2025-08-06"}
+{"customer_id":"C0241","name":"Zoya Reddy","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2025-07-21"}
+{"customer_id":"C0242","name":"Nisha Joshi","email":"nisha.joshi242@example.com","city":"gurugram","state":"Haryana","segment":"consumer","signup_date":"2025-12-15"}
+{"customer_id":"C0243","name":"Sana Patel","email":"sana.patel243@example.com","city":"Gurugram","state":"Haryana","segment":"business","signup_date":"2026-03-26"}
+{"customer_id":"C0244","name":"Kabir Chopra","email":"kabir.chopra244@example.com","city":"Pune","state":"Maharashtra","segment":"consumer","signup_date":"2024-11-14"}
+{"customer_id":"C0245","name":"Sana Nair","email":"sana.nair245@example.com","city":"Kolkata","state":"West Bengal","segment":"consumer","signup_date":"2026-04-30"}
+{"customer_id":"C0246","name":"Isha Sharma","email":"isha.sharma246@example.com","city":"Hyderabad","state":"Telangana","segment":"consumer","signup_date":"24/12/2025"}
+{"customer_id":"C0247","name":"Vikram Joshi","email":"vikram.joshi247@example.com","city":"Delhi","state":"Delhi","segment":"business","signup_date":"2025-07-25"}
+{"customer_id":"C0248","name":"Aarav Nair","email":"aarav.nair248@example.com","city":"Mumbai","state":"Maharashtra","segment":"consumer","signup_date":"08/03/2026"}
+{"customer_id":"C0249","name":"Aarav Patel","email":"aarav.patel249@example.com","city":"Delhi","state":"Delhi","segment":"consumer","signup_date":"2024-01-25"}
+{"customer_id":"C0250","name":"Meera Singh","email":"meera.singh250@example.com","city":"Hyderabad","state":"Telangana","segment":"consumer","signup_date":"2026-03-23"}
+{"customer_id":"C0251","name":"Aarav Malik","email":"aarav.malik251@example.com","city":"Delhi","state":"Delhi","segment":"consumer","signup_date":"2024-02-24"}
+{"customer_id":"C0252","name":"Sana Mehta","email":"sana.mehta252@example.com","city":"Hyderabad","state":"Telangana","segment":"consumer","signup_date":"2026-05-04"}
+{"customer_id":"C0253","name":"Sana Bose","email":"sana.bose253@example.com","city":"Hyderabad","state":"Telangana","segment":"consumer","signup_date":"2026-05-04"}
+{"customer_id":"C0254","name":"Neel Bhat","email":"neel.bhat254@example.com","city":"PUNE","state":"Maharashtra","segment":"business","signup_date":"2025-04-10"}
+{"customer_id":"C0255","name":"Kabir Nair","email":"kabir.nair255@example.com","city":"Bengaluru","state":"Karnataka","segment":"consumer","signup_date":"2025-04-22"}
+{"customer_id":"C0256","name":"Rahul Das","email":"rahul.das256@example.com","city":"Pune","state":"Maharashtra","segment":"consumer","signup_date":"2025-08-09"}
+{"customer_id":"C0257","name":"Pooja Menon","email":"pooja.menon257@example.com","city":"Bengaluru","state":"Karnataka","segment":"CONSUMER","signup_date":"2024-01-23"}
+{"customer_id":"C0258","name":"Kabir Joshi","email":"kabir.joshi258@example.com","city":"Mumbai","state":"Maharashtra","segment":"consumer","signup_date":"2024-05-05"}
+{"customer_id":"C0259","name":"Nisha Joshi","email":"nisha.joshi259@example.com","city":"Mumbai","state":"Maharashtra","segment":"consumer","signup_date":"2025-03-25"}
+{"customer_id":"C0260","name":"Karan Menon","email":"","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2025-06-12"}
+{"customer_id":"C0261","name":"Diya Bhat","email":"diya.bhat261@example.com","city":"Bengaluru","state":"Karnataka","segment":"consumer","signup_date":"2025-05-06"}
+{"customer_id":"C0262","name":"Sana Das","email":"sana.das262@example.com","city":"Mumbai","state":"Maharashtra","segment":"consumer","signup_date":"2024-04-01"}
+{"customer_id":"C0263","name":"Meera Bose","email":"meera.bose263@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2024-11-27"}
+{"customer_id":"C0264","name":"Vikram Chopra","email":"vikram.chopra264@example.com","city":"Hyderabad","state":"Telangana","segment":"consumer","signup_date":"2024-03-28"}
+{"customer_id":"C0265","name":"Imran Mehta","email":"imran.mehta265@example.com","city":"Delhi","state":"Delhi","segment":"business","signup_date":"2025-11-02"}
+{"customer_id":"C0266","name":"Rohan Nair","email":"rohan.nair266@example.com","city":"Delhi","state":"Delhi","segment":"consumer","signup_date":"2025-10-26"}
+{"customer_id":"C0267","name":"Tara Menon","email":"tara.menon267@example.com","city":"Delhi","state":"Delhi","segment":"consumer","signup_date":"2024-12-06"}
+{"customer_id":"C0268","name":"Arjun Bhat","city":"Hyderabad","state":"Telangana","segment":"consumer","signup_date":"2026-01-11"}
+{"customer_id":"C0269","name":"Neel Kapoor","email":"neel.kapoor269@example.com","city":"Bengaluru","state":"Karnataka","segment":"consumer","signup_date":"2026-05-25"}
+{"customer_id":"C0270","name":"Meera Gupta","email":"meera.gupta270@example.com","city":"Delhi","state":"Delhi","segment":"consumer","signup_date":"2024-12-26"}
+{"customer_id":"C0271","name":"Arjun Kapoor","email":"arjun.kapoor271@example.com","city":"Kolkata","state":"West Bengal","segment":"consumer","signup_date":"2026-03-25"}
+{"customer_id":"C0272","name":"Kabir Khan","email":"kabir.khan272@example.com","city":"Delhi","state":"Delhi","segment":"consumer","signup_date":"2024-12-24"}
+{"customer_id":"C0273","name":"Sana Joshi","email":"sana.joshi273@example.com","city":"Delhi","state":"Delhi","segment":"consumer","signup_date":"2026-04-30"}
+{"customer_id":"C0274","name":"Pooja Reddy","email":"pooja.reddy274@example.com","city":"Delhi","state":"Delhi","segment":"consumer","signup_date":"2026-06-29"}
+{"customer_id":"C0275","name":"Rahul Das","email":"rahul.das275@example.com","city":"hyderabad","state":"Telangana","segment":"business","signup_date":"2024-12-13"}
+{"customer_id":"C0276","name":"Sana Bhat","email":"sana.bhat276@example.com","city":"Hyderabad","state":"Telangana","segment":"consumer","signup_date":"2025-04-24"}
+{"customer_id":"C0277","name":"Nisha Singh","email":"nisha.singh277@example.com","city":"Gurugram","state":"Haryana","segment":"consumer","signup_date":"2026-06-11"}
+{"customer_id":"C0278","name":"Ananya Bhat","email":"ananya.bhat278@example.com","city":"Hyderabad","state":"Telangana","segment":"consumer","signup_date":"2025-08-07"}
+{"customer_id":"C0279","name":"Aarav Patel","email":"aarav.patel279@example.com","city":"Bengaluru","state":"Karnataka","segment":"business","signup_date":"2026-06-28"}
+{"customer_id":"C0280","name":"Imran Chopra","email":"imran.chopra280@example.com","city":"hyderabad","state":"Telangana","segment":"consumer","signup_date":"2024-11-28"}
+{"customer_id":"C0281","name":"Sana Das","email":"sana.das281@example.com","city":"Gurugram","state":"Haryana","segment":"consumer","signup_date":"2024-05-10"}
+{"customer_id":"C0282","name":"Rahul Verma","email":"rahul.verma282@example.com","city":"Gurugram","state":"Haryana","segment":"consumer","signup_date":"2025-12-22"}
+{"customer_id":"C0283","name":"Diya Bose","email":"diya.bose283@example.com","city":"Mumbai","state":"Maharashtra","segment":"business","signup_date":"2025-09-29"}
+{"customer_id":"C0284","name":"Isha Gupta","email":"isha.gupta284@example.com","city":"Chennai","state":"Tamil Nadu","segment":"business","signup_date":"2025-04-14"}
+{"customer_id":"C0285","name":"Aarav Verma","email":"aarav.verma285@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2024-02-12"}
+{"customer_id":"C0286","name":"Neel Sharma","email":"neel.sharma286@example.com","city":"Hyderabad","state":"Telangana","segment":"consumer","signup_date":"2025-02-07"}
+{"customer_id":"C0287","name":"Arjun Menon","email":"arjun.menon287@example.com","city":"Hyderabad","state":"Telangana","segment":"consumer","signup_date":"2026-03-26"}
+{"customer_id":"C0288","name":"Aarav Gupta","email":"aarav.gupta288@example.com","city":"Bengaluru","state":"Karnataka","segment":"consumer","signup_date":"2026-05-30"}
+{"customer_id":"C0289","name":"Ananya Rao","email":"ananya.rao289@example.com","city":"Bengaluru","state":"Karnataka","segment":"consumer","signup_date":"2026-06-26"}
+{"customer_id":"C0290","name":"Kabir Mehta","email":"kabir.mehta290@example.com","city":"Hyderabad","state":"Telangana","segment":"business","signup_date":"2024-04-15"}
+{"customer_id":"C0291","name":"Neel Sharma","email":"neel.sharma291@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2024-08-22"}
+{"customer_id":"C0292","name":"Zoya Bhat","email":"zoya.bhat292@example.com","city":"Delhi","state":"Delhi","segment":"consumer","signup_date":"2024-08-28"}
+{"customer_id":"C0293","name":"Neel Reddy","email":"neel.reddy293@example.com","city":"Delhi","state":"Delhi","segment":"consumer","signup_date":"2024-06-12"}
+{"customer_id":"C0294","name":"Meera Mehta","email":"meera.mehta294@example.com","city":"Pune","state":"Maharashtra","segment":"consumer","signup_date":"13/11/2025"}
+{"customer_id":"C0295","name":"Diya Sen","email":"diya.sen295@example.com","city":"Bengaluru","state":"Karnataka","segment":"consumer","signup_date":"2024-01-11"}
+{"customer_id":"C0296","name":"Karan Reddy","email":"karan.reddy296@example.com","city":"KOLKATA","state":"West Bengal","segment":"consumer","signup_date":"2024-11-21"}
+{"customer_id":"C0297","name":"Sana Kapoor","email":"sana.kapoor297@example.com","city":"Delhi","state":"Delhi","segment":"business","signup_date":"2024-06-18"}
+{"customer_id":"C0298","name":"Dev Das","email":"dev.das298@example.com","city":"Chennai","state":"Tamil Nadu","segment":"consumer","signup_date":"2026-05-30"}
+{"customer_id":"C0299","name":"Arjun Joshi","email":"arjun.joshi299@example.com","city":"Bengaluru","state":"Karnataka","segment":"consumer","signup_date":"2026-06-04"}
+{"customer_id":"C0300","name":"Isha Singh","email":"isha.singh300@example.com","city":"Pune","state":"Maharashtra","segment":"consumer","signup_date":"2026-05-29"}
+{"customer_id":"C0050","name":"Nisha Menon","email":"nisha.menon50@example.com","city":"Gurugram","state":"Haryana","segment":"business","signup_date":"2025-12-18"}
+{"customer_id":"C0130","name":"Nisha Kapoor","email":"nisha.kapoor130@example.com","city":"Delhi","state":"Delhi","segment":"consumer","signup_date":"2024-08-26"}
+{"customer_id":"C0045","name":"Kabir Verma","email":"kabir.verma45@example.com","city":"Pune","state":"Maharashtra","segment":"consumer","signup_date":"2025-03-30"}
+{"customer_id":"C0067","name":"Pooja Verma","email":"pooja.verma67@example.com","city":"Bengaluru","state":"Karnataka","segment":"consumer","signup_date":"2024-12-22"}
+{"customer_id":"C0235","name":"Kabir Malik","email":"kabir.malik235@example.com","city":"Bengaluru","state":"Karnataka","segment":"consumer","signup_date":"2025-09-28"}
+{"customer_id":"C0209","name":"Pooja Gupta","email":"pooja.gupta209@example.com","city":"Mumbai","state":"Maharashtra","segment":"consumer","signup_date":"2025-04-23"}
+{"customer_id":"C0155","name":"Rohan Sharma","email":"rohan.sharma155@example.com","city":"Kolkata","state":"West Bengal","segment":"business","signup_date":"2025-05-03"}
+{"customer_id":"C0021","name":"Pooja Patel","email":"pooja.patel21@example.com","city":"Pune","state":"Maharashtra","segment":"business","signup_date":"2026-05-15"}

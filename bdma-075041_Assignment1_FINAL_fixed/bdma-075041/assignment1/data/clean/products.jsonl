@@ -1,0 +1,40 @@
+{"_id":"P001","name":"Wireless Earbuds","category":"Electronics","brand":"Voltix","unit_price":22415,"stock_qty":494,"is_active":true}
+{"_id":"P002","name":"Bluetooth Speaker","category":"Electronics","brand":"Voltix","unit_price":22332,"stock_qty":160,"is_active":true}
+{"_id":"P003","name":"Smartwatch","category":"Electronics","brand":"Nuvo","unit_price":14984,"stock_qty":188,"is_active":true}
+{"_id":"P004","name":"27in Monitor","category":"Electronics","brand":"Voltix","unit_price":9598,"stock_qty":347,"is_active":false}
+{"_id":"P005","name":"Mechanical Keyboard","category":"Electronics","brand":"Voltix","unit_price":4881,"stock_qty":198,"is_active":true}
+{"_id":"P006","name":"Webcam HD","category":"Electronics","brand":"Voltix","unit_price":6091,"stock_qty":null,"is_active":true}
+{"_id":"P007","name":"Power Bank 20000mAh","category":"Electronics","brand":"Nuvo","unit_price":42458,"stock_qty":14,"is_active":true}
+{"_id":"P008","name":"Tablet 10in","category":"Electronics","brand":"Kelmar","unit_price":34035,"stock_qty":482,"is_active":true}
+{"_id":"P009","name":"Air Fryer","category":"Home & Kitchen","brand":"Aurora","unit_price":698,"stock_qty":244,"is_active":true}
+{"_id":"P010","name":"Mixer Grinder","category":"Home & Kitchen","brand":"Aurora","unit_price":2987,"stock_qty":144,"is_active":false}
+{"_id":"P011","name":"Non-stick Pan","category":"Home & Kitchen","brand":"Cookwell","unit_price":5302,"stock_qty":428,"is_active":true}
+{"_id":"P012","name":"Electric Kettle","category":"Home & Kitchen","brand":"Aurora","unit_price":1824,"stock_qty":475,"is_active":true}
+{"_id":"P013","name":"Vacuum Flask","category":"Home & Kitchen","brand":"Cookwell","unit_price":2522,"stock_qty":19,"is_active":true}
+{"_id":"P014","name":"Bedsheet Set","category":"Home & Kitchen","brand":"Cookwell","unit_price":5317,"stock_qty":286,"is_active":true}
+{"_id":"P015","name":"LED Desk Lamp","category":"Home & Kitchen","brand":"Aurora","unit_price":2483,"stock_qty":283,"is_active":true}
+{"_id":"P016","name":"Storage Boxes","category":"Home & Kitchen","brand":"Cookwell","unit_price":5775,"stock_qty":352,"is_active":true}
+{"_id":"P017","name":"Cotton T-Shirt","category":"Fashion","brand":"Kestrel","unit_price":4480,"stock_qty":146,"is_active":true}
+{"_id":"P018","name":"Slim Jeans","category":"Fashion","brand":"Kestrel","unit_price":2427,"stock_qty":437,"is_active":true}
+{"_id":"P019","name":"Running Shoes","category":"Fashion","brand":"Kestrel","unit_price":403,"stock_qty":179,"is_active":true}
+{"_id":"P020","name":"Hooded Sweatshirt","category":"Fashion","brand":"UrbanLoom","unit_price":495,"stock_qty":189,"is_active":true}
+{"_id":"P021","name":"Leather Belt","category":"Fashion","brand":"Threadly","unit_price":3688,"stock_qty":473,"is_active":true}
+{"_id":"P022","name":"Backpack 25L","category":"Fashion","brand":"Threadly","unit_price":3259,"stock_qty":248,"is_active":false}
+{"_id":"P023","name":"Sunglasses","category":"Fashion","brand":"UrbanLoom","unit_price":1129,"stock_qty":441,"is_active":true}
+{"_id":"P024","name":"Formal Shirt","category":"Fashion","brand":"Kestrel","unit_price":2330,"stock_qty":305,"is_active":true}
+{"_id":"P025","name":"Basmati Rice 5kg","category":"Grocery","brand":"PureDaily","unit_price":473,"stock_qty":77,"is_active":true}
+{"_id":"P026","name":"Cold Pressed Oil 1L","category":"Grocery","brand":"Harvest Co","unit_price":734,"stock_qty":69,"is_active":true}
+{"_id":"P027","name":"Green Tea 100 bags","category":"Grocery","brand":"PureDaily","unit_price":210,"stock_qty":1,"is_active":false}
+{"_id":"P028","name":"Almonds 500g","category":"Grocery","brand":"Harvest Co","unit_price":811,"stock_qty":19,"is_active":true}
+{"_id":"P029","name":"Instant Oats 1kg","category":"Grocery","brand":"FreshLeaf","unit_price":673,"stock_qty":346,"is_active":true}
+{"_id":"P030","name":"Ground Coffee 250g","category":"Grocery","brand":"PureDaily","unit_price":92,"stock_qty":370,"is_active":true}
+{"_id":"P031","name":"Honey 500g","category":"Grocery","brand":"PureDaily","unit_price":625,"stock_qty":128,"is_active":true}
+{"_id":"P032","name":"Pasta 500g","category":"Grocery","brand":"Harvest Co","unit_price":841,"stock_qty":null,"is_active":true}
+{"_id":"P033","name":"Face Wash","category":"Beauty","brand":"Velvet Co","unit_price":1328,"stock_qty":375,"is_active":false}
+{"_id":"P034","name":"Sunscreen SPF50","category":"Beauty","brand":"Pureskin","unit_price":2156,"stock_qty":247,"is_active":false}
+{"_id":"P035","name":"Shampoo 340ml","category":"Beauty","brand":"Velvet Co","unit_price":1417,"stock_qty":286,"is_active":true}
+{"_id":"P036","name":"Moisturiser","category":"Beauty","brand":"Pureskin","unit_price":2033,"stock_qty":141,"is_active":true}
+{"_id":"P037","name":"Lip Balm","category":"Beauty","brand":"Velvet Co","unit_price":529,"stock_qty":286,"is_active":true}
+{"_id":"P038","name":"Hair Serum","category":"Beauty","brand":"Velvet Co","unit_price":2363,"stock_qty":164,"is_active":true}
+{"_id":"P039","name":"Body Lotion","category":"Beauty","brand":"Pureskin","unit_price":706,"stock_qty":485,"is_active":true}
+{"_id":"P040","name":"Perfume 50ml","category":"Beauty","brand":"Pureskin","unit_price":1625,"stock_qty":326,"is_active":false}

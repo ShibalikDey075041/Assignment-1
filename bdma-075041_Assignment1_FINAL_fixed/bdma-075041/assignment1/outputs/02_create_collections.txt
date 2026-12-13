@@ -1,0 +1,23 @@
+Collections now present:
+[
+  "customers",
+  "orders",
+  "products",
+  "raw_customers",
+  "raw_orders",
+  "raw_products",
+  "rejected_orders"
+]
+insertOne (valid document)  ->
+{
+  "acknowledged": true,
+  "insertedId": "C9001"
+}
+insertOne (invalid: city lower-case, segment VIP, date as text) -> MongoServerError: Document failed validation (code 121)
+insertOne (duplicate _id) -> MongoServerError: E11000 duplicate key error collection: scratch_customers index: _id_ dup key: { _id: "C9001" }
+insertMany (2 valid documents) ->
+{
+  "acknowledged": true,
+  "insertedCount": 2
+}
+scratch_customers now holds 3 documents; dropping it.

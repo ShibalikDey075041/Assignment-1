@@ -1,0 +1,6 @@
+{
+  "name": "bdma-assignment1-tools",
+  "private": true,
+  "description": "Only needed for tools/mongo_shim.js (offline check without a MongoDB server)",
+  "dependencies": { "mingo": "^7.2.8" }
+}

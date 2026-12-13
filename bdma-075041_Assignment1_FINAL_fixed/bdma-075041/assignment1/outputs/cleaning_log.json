@@ -1,0 +1,285 @@
+{
+ "flow": {
+  "customers": {
+   "raw": 308,
+   "after_dedupe": 300,
+   "rejected": 0,
+   "clean": 300
+  },
+  "products": {
+   "raw": 42,
+   "after_dedupe": 40,
+   "rejected": 0,
+   "clean": 40
+  },
+  "orders": {
+   "raw": 1530,
+   "after_dedupe": 1500,
+   "rejected": 74,
+   "clean": 1426
+  }
+ },
+ "checks": [
+  {
+   "id": "customers.duplicate_rows",
+   "collection": "customers",
+   "check": "Duplicate customer_id",
+   "found": 8,
+   "action": "Kept first occurrence, dropped repeats (all repeats were byte-identical: 8 of 8)",
+   "remaining_after": 0,
+   "note": ""
+  },
+  {
+   "id": "customers.missing_email",
+   "collection": "customers",
+   "check": "Missing / blank email",
+   "found": 15,
+   "action": "Stored as null (email is optional in the data dictionary); no value invented",
+   "remaining_after": 0,
+   "note": "valid-missing: guest sign-ups may have no e-mail"
+  },
+  {
+   "id": "customers.city_variants",
+   "collection": "customers",
+   "check": "City spelling / case / alias variants",
+   "found": 25,
+   "action": "Trimmed, case-folded, aliases (Bangalore->Bengaluru, New Delhi->Delhi, Gurgaon->Gurugram) and one-typo match to the 8-city list",
+   "remaining_after": 0,
+   "note": ""
+  },
+  {
+   "id": "customers.segment_variants",
+   "collection": "customers",
+   "check": "Segment case / spacing variants",
+   "found": 12,
+   "action": "Lower-cased and trimmed to consumer | business",
+   "remaining_after": 0,
+   "note": ""
+  },
+  {
+   "id": "customers.date_format_dmy",
+   "collection": "customers",
+   "check": "signup_date stored as DD/MM/YYYY text (mixed with ISO)",
+   "found": 20,
+   "action": "Parsed both formats into real Date values (slash form read as day/month/year)",
+   "remaining_after": 0,
+   "note": ""
+  },
+  {
+   "id": "customers.signup_in_future",
+   "collection": "customers",
+   "check": "signup_date after extract date",
+   "found": 0,
+   "action": "No issue found - nothing changed",
+   "remaining_after": 0,
+   "note": ""
+  },
+  {
+   "id": "products.duplicate_rows",
+   "collection": "products",
+   "check": "Duplicate product_id",
+   "found": 2,
+   "action": "Kept first occurrence (all repeats identical: 2 of 2)",
+   "remaining_after": 0,
+   "note": ""
+  },
+  {
+   "id": "products.category_variants",
+   "collection": "products",
+   "check": "Category spelling / case variants",
+   "found": 6,
+   "action": "Normalised (case, spacing, \"and\" vs \"&\") and one/two-edit typo match (Electroncis, Fashon, Beuaty) to the 5 categories",
+   "remaining_after": 0,
+   "note": ""
+  },
+  {
+   "id": "products.price_as_string",
+   "collection": "products",
+   "check": "unit_price stored as text",
+   "found": 3,
+   "action": "Converted to number",
+   "remaining_after": 0,
+   "note": ""
+  },
+  {
+   "id": "products.price_not_positive",
+   "collection": "products",
+   "check": "unit_price <= 0 (invalid range)",
+   "found": 1,
+   "action": "Replaced with the median sale price seen on 79 order lines for that product (P004: -499 -> 9598)",
+   "remaining_after": 0,
+   "note": "evidence-based repair, flagged in the log; not a guess"
+  },
+  {
+   "id": "products.stock_negative",
+   "collection": "products",
+   "check": "stock_qty < 0 (invalid range)",
+   "found": 2,
+   "action": "Set to null (true stock unknown); null allowed for stock_qty",
+   "remaining_after": 0,
+   "note": ""
+  },
+  {
+   "id": "orders.duplicate_rows",
+   "collection": "orders",
+   "check": "Duplicate order_id",
+   "found": 30,
+   "action": "Kept first occurrence (repeats were identical re-sent rows)",
+   "remaining_after": 0,
+   "note": ""
+  },
+  {
+   "id": "orders.missing_customer_id",
+   "collection": "orders",
+   "check": "Missing customer_id (mandatory reference)",
+   "found": 6,
+   "action": "Quarantined to data/rejected/orders.jsonl with reason (true value cannot be known)",
+   "remaining_after": 0,
+   "note": ""
+  },
+  {
+   "id": "orders.unknown_customer",
+   "collection": "orders",
+   "check": "customer_id not found in customers (broken reference)",
+   "found": 18,
+   "action": "Quarantined to data/rejected/orders.jsonl with reason (true value cannot be known)",
+   "remaining_after": 0,
+   "note": ""
+  },
+  {
+   "id": "orders.missing_order_date",
+   "collection": "orders",
+   "check": "Missing order_date (mandatory)",
+   "found": 6,
+   "action": "Quarantined to data/rejected/orders.jsonl with reason (true value cannot be known)",
+   "remaining_after": 0,
+   "note": ""
+  },
+  {
+   "id": "orders.future_date",
+   "collection": "orders",
+   "check": "order_date after extract date 2026-11-30 (impossible)",
+   "found": 10,
+   "action": "Quarantined to data/rejected/orders.jsonl with reason (true value cannot be known)",
+   "remaining_after": 0,
+   "note": ""
+  },
+  {
+   "id": "orders.order_before_signup",
+   "collection": "orders",
+   "check": "Order dated before the customer signed up",
+   "found": 0,
+   "action": "No issue found - nothing changed",
+   "remaining_after": 0,
+   "note": ""
+  },
+  {
+   "id": "orders.unknown_product",
+   "collection": "orders",
+   "check": "An order line references a product_id not in products (broken reference)",
+   "found": 14,
+   "action": "Quarantined to data/rejected/orders.jsonl with reason (true value cannot be known)",
+   "remaining_after": 0,
+   "note": ""
+  },
+  {
+   "id": "orders.quantity_not_positive",
+   "collection": "orders",
+   "check": "Line quantity <= 0 (invalid range)",
+   "found": 12,
+   "action": "Quarantined to data/rejected/orders.jsonl with reason (true value cannot be known)",
+   "remaining_after": 0,
+   "note": ""
+  },
+  {
+   "id": "orders.discount_out_of_range",
+   "collection": "orders",
+   "check": "Line discount_pct outside 0-90 (invalid range)",
+   "found": 8,
+   "action": "Quarantined to data/rejected/orders.jsonl with reason (true value cannot be known)",
+   "remaining_after": 0,
+   "note": ""
+  },
+  {
+   "id": "orders.date_format_dmy",
+   "collection": "orders",
+   "check": "order_date stored as DD/MM/YYYY text (mixed with ISO)",
+   "found": 120,
+   "action": "Parsed both formats into real Date values (slash form read as day/month/year)",
+   "remaining_after": 0,
+   "note": "convention check: slash dates with day>12 exist, so month-first is impossible for those"
+  },
+  {
+   "id": "orders.quantity_as_string",
+   "collection": "orders",
+   "check": "Line quantity stored as text",
+   "found": 40,
+   "action": "Converted to number",
+   "remaining_after": 0,
+   "note": ""
+  },
+  {
+   "id": "orders.price_as_string",
+   "collection": "orders",
+   "check": "Line unit_price stored as text",
+   "found": 25,
+   "action": "Converted to number",
+   "remaining_after": 0,
+   "note": ""
+  },
+  {
+   "id": "orders.status_variants",
+   "collection": "orders",
+   "check": "status case / spacing / typo variants",
+   "found": 60,
+   "action": "Mapped to Delivered|Shipped|Cancelled|Returned|Pending (e.g. Delivred, Canceled)",
+   "remaining_after": 0,
+   "note": ""
+  },
+  {
+   "id": "orders.payment_variants",
+   "collection": "orders",
+   "check": "payment_method spelling variants",
+   "found": 70,
+   "action": "Mapped to UPI|Card|COD|NetBanking (e.g. \"Net Banking\", \"C.O.D\")",
+   "remaining_after": 0,
+   "note": ""
+  },
+  {
+   "id": "orders.total_mismatch",
+   "collection": "orders",
+   "check": "total_amount differs from the sum of its lines (qty x price x (1-discount))",
+   "found": 35,
+   "action": "Recomputed total_amount from the lines (lines are the source of truth)",
+   "remaining_after": 0,
+   "note": ""
+  },
+  {
+   "id": "orders.bulk_outliers",
+   "collection": "orders",
+   "check": "Investigate extreme quantity (>= 50 units on one line)",
+   "found": 5,
+   "action": "Investigated, KEPT: 5 of 5 belong to business-segment customers, quantity is a plausible bulk purchase of a grocery item, and totals reconcile",
+   "remaining_after": 0,
+   "note": "outliers are not errors just because they are large"
+  },
+  {
+   "id": "orders.shipping_city_differs",
+   "collection": "orders",
+   "check": "Shipping city differs from customer home city",
+   "found": 178,
+   "action": "Not an error (gift / office delivery) - kept unchanged",
+   "remaining_after": 0,
+   "note": "recorded so the choice is visible"
+  },
+  {
+   "id": "orders.line_price_vs_catalogue",
+   "collection": "orders",
+   "check": "Line unit_price differs from current catalogue price",
+   "found": 0,
+   "action": "No issue found - nothing changed",
+   "remaining_after": 0,
+   "note": ""
+  }
+ ]
+}

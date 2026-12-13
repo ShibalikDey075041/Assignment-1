@@ -1,0 +1,162 @@
+CHECK                                                             RAW   CLEAN  RESULT
+----------------------------------------------------------------------------------------
+customers: rows                                                   308     300  ok (expected 300)
+customers: duplicate key rows (extra copies)                        8       0  ok
+customers: missing/blank email (VALID to be missing)               15      15  ok (null is allowed)
+customers: city not in the 8 canonical names                       25       0  ok
+customers: segment not consumer|business                           12       0  ok
+customers: signup_date is not a Date type                         308       0  ok
+customers: signup_date written DD/MM/YYYY                          20       0  ok
+products: rows                                                     42      40  ok (expected 40)
+products: duplicate key rows (extra copies)                         2       0  ok
+products: category not in the 5 canonical names                     6       0  ok
+products: unit_price not numeric                                    3       0  ok
+products: unit_price <= 0                                           1       0  ok
+products: stock_qty < 0                                             2       0  ok
+orders: rows                                                     1530    1426  ok (expected 1426)
+orders: duplicate key rows (extra copies)                          30       0  ok
+orders: missing customer_id                                         6       0  ok
+orders: missing order_date                                          6       0  ok
+orders: order_date is not a Date type (includes missing)         1530       0  ok
+orders: order_date written DD/MM/YYYY                             120       0  ok
+orders: order_date after extract date (future)                     10       0  ok
+orders: status not in allowed list                                 60       0  ok
+orders: payment_method not in allowed list                         70       0  ok
+orders: a line quantity stored as text                             40       0  ok
+orders: a line unit_price stored as text                           25       0  ok
+orders: a line quantity <= 0                                       12       0  ok
+orders: a line discount_pct outside 0-90                            8       0  ok
+orders: customer_id not found in customers                         18       0  ok
+orders: a line product_id not found in products                    14       0  ok
+orders: total_amount != sum of its lines                           55       0  ok
+orders: extreme line quantity >= 50 (investigated, KEEP)            5       5  ok (expected 5)
+----------------------------------------------------------------------------------------
+All checks passed on the cleaned collections.
+
+Distinct values, raw vs clean (category / status / payment / city / segment):
+  products.category         raw: 10 distinct   clean:  5 distinct
+  orders.status             raw: 16 distinct   clean:  5 distinct
+  orders.payment_method     raw: 13 distinct   clean:  4 distinct
+  customers.city            raw: 21 distinct   clean:  8 distinct
+  customers.segment         raw:  5 distinct   clean:  2 distinct
+
+Raw category spellings found:
+[
+  'Beauty',
+  'Beuaty',
+  'Electronics',
+  'Fashion',
+  'Grocery',
+  'Home & Kitchen',
+  'electronics',
+  'fashion',
+  'grocery',
+  'home & kitchen'
+]
+
+Business rule checked with a join: customers with no orders (informational, not an error):
+{
+  customers_without_orders: 15
+}
+
+Quarantine (rejected_orders) by reason - nothing was silently dropped:
+[
+  {
+    _id: 'unknown_customer',
+    orders: 18
+  },
+  {
+    _id: 'unknown_product',
+    orders: 14
+  },
+  {
+    _id: 'quantity_not_positive',
+    orders: 12
+  },
+  {
+    _id: 'future_date',
+    orders: 10
+  },
+  {
+    _id: 'discount_out_of_range',
+    orders: 8
+  },
+  {
+    _id: 'missing_order_date',
+    orders: 6
+  },
+  {
+    _id: 'missing_customer_id',
+    orders: 6
+  }
+]
+Quarantined total: 74  | raw rows 1530 - 30 duplicates - 74 quarantined = 1426 clean orders (collection holds 1426).
+
+Investigating the outliers (quantity >= 50): who ordered them?
+[
+  {
+    _id: 'O00155',
+    total_amount: 143924.4,
+    segment: 'business',
+    big_lines: [
+      {
+        product_id: 'P031',
+        quantity: 120,
+        unit_price: 625,
+        discount_pct: 10
+      }
+    ]
+  },
+  {
+    _id: 'O00167',
+    total_amount: 77950.8,
+    segment: 'business',
+    big_lines: [
+      {
+        product_id: 'P026',
+        quantity: 118,
+        unit_price: 734,
+        discount_pct: 10
+      }
+    ]
+  },
+  {
+    _id: 'O00879',
+    total_amount: 8528.4,
+    segment: 'business',
+    big_lines: [
+      {
+        product_id: 'P030',
+        quantity: 103,
+        unit_price: 92,
+        discount_pct: 10
+      }
+    ]
+  },
+  {
+    _id: 'O01359',
+    total_amount: 9387.9,
+    segment: 'business',
+    big_lines: [
+      {
+        product_id: 'P030',
+        quantity: 93,
+        unit_price: 92,
+        discount_pct: 10
+      }
+    ]
+  },
+  {
+    _id: 'O01439',
+    total_amount: 55125,
+    segment: 'business',
+    big_lines: [
+      {
+        product_id: 'P031',
+        quantity: 98,
+        unit_price: 625,
+        discount_pct: 10
+      }
+    ]
+  }
+]

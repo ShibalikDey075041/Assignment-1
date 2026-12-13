@@ -1,0 +1,7 @@
+raw_customers: 308 document(s) imported successfully. 0 document(s) failed to import.  [data/raw/customers.jsonl]
+raw_products: 42 document(s) imported successfully. 0 document(s) failed to import.  [data/raw/products.jsonl]
+raw_orders: 1530 document(s) imported successfully. 0 document(s) failed to import.  [data/raw/orders.jsonl]
+customers: 300 document(s) imported successfully. 0 document(s) failed to import.  [data/clean/customers.jsonl]
+products: 40 document(s) imported successfully. 0 document(s) failed to import.  [data/clean/products.jsonl]
+orders: 1426 document(s) imported successfully. 0 document(s) failed to import.  [data/clean/orders.jsonl]
+rejected_orders: 74 document(s) imported successfully. 0 document(s) failed to import.  [data/rejected/orders.jsonl]

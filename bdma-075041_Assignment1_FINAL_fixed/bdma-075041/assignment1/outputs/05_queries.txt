@@ -1,0 +1,322 @@
+
+=== Q1  Counts per collection ===
+{
+  customers: 300,
+  products: 40,
+  orders: 1426,
+  order_lines_embedded: 3087
+}
+
+=== Q2  Filter + projection + sort + limit: five biggest Delivered orders above Rs 50,000 (no items, no _id noise) ===
+[
+  {
+    customer_id: 'C0239',
+    order_date: ISODate('2025-06-12T00:00:00.000Z'),
+    total_amount: 436715
+  },
+  {
+    customer_id: 'C0121',
+    order_date: ISODate('2026-11-29T12:36:00.000Z'),
+    total_amount: 430192.4
+  },
+  {
+    customer_id: 'C0039',
+    order_date: ISODate('2024-12-08T15:35:00.000Z'),
+    total_amount: 424580
+  },
+  {
+    customer_id: 'C0155',
+    order_date: ISODate('2025-05-10T14:56:00.000Z'),
+    total_amount: 401080.1
+  },
+  {
+    customer_id: 'C0121',
+    order_date: ISODate('2026-10-12T09:49:00.000Z'),
+    total_amount: 397360.25
+  }
+]
+
+=== Q3  Count with a filter on an embedded array: orders with 3 or more units of one line of product P007 ===
+{
+  orders: 35
+}
+
+=== Q4  Filter on two values + projection that hides e-mail + sort: business customers in Delhi or Mumbai, oldest sign-ups first (top 5) ===
+[
+  {
+    _id: 'C0109',
+    name: 'Vikram Gupta',
+    city: 'Delhi',
+    signup_date: ISODate('2024-04-26T00:00:00.000Z')
+  },
+  {
+    _id: 'C0297',
+    name: 'Sana Kapoor',
+    city: 'Delhi',
+    signup_date: ISODate('2024-06-18T00:00:00.000Z')
+  },
+  {
+    _id: 'C0039',
+    name: 'Ananya Sharma',
+    city: 'Delhi',
+    signup_date: ISODate('2024-07-15T00:00:00.000Z')
+  },
+  {
+    _id: 'C0229',
+    name: 'Tara Mehta',
+    city: 'Delhi',
+    signup_date: ISODate('2024-08-13T00:00:00.000Z')
+  },
+  {
+    _id: 'C0053',
+    name: 'Diya Iyer',
+    city: 'Mumbai',
+    signup_date: ISODate('2024-08-27T00:00:00.000Z')
+  }
+]
+
+=== Q5  distinct + group: payment methods and the order count / share per order status ===
+[
+  'COD',
+  'Card',
+  'NetBanking',
+  'UPI'
+]
+[
+  {
+    orders: 1008,
+    status: 'Delivered',
+    share_pct: 70.7
+  },
+  {
+    orders: 120,
+    status: 'Shipped',
+    share_pct: 8.4
+  },
+  {
+    orders: 115,
+    status: 'Cancelled',
+    share_pct: 8.1
+  },
+  {
+    orders: 113,
+    status: 'Returned',
+    share_pct: 7.9
+  },
+  {
+    orders: 70,
+    status: 'Pending',
+    share_pct: 4.9
+  }
+]
+
+=== Q6  RELATIONSHIP (orders -> customers via customer_id): net sales and orders by customer city ===
+[
+  {
+    orders: 193,
+    city: 'Gurugram',
+    net_sales: 7434483
+  },
+  {
+    orders: 154,
+    city: 'Chennai',
+    net_sales: 4542452
+  },
+  {
+    orders: 136,
+    city: 'Bengaluru',
+    net_sales: 4366211
+  },
+  {
+    orders: 170,
+    city: 'Delhi',
+    net_sales: 4251196
+  },
+  {
+    orders: 157,
+    city: 'Hyderabad',
+    net_sales: 3886224
+  },
+  {
+    orders: 139,
+    city: 'Pune',
+    net_sales: 3726762
+  },
+  {
+    orders: 128,
+    city: 'Kolkata',
+    net_sales: 3306394
+  },
+  {
+    orders: 121,
+    city: 'Mumbai',
+    net_sales: 3248563
+  }
+]
+
+=== Q7  RELATIONSHIP (embedded lines -> products via product_id): net sales by product category ===
+[
+  {
+    units: 1255,
+    category: 'Electronics',
+    net_sales: 25440764
+  },
+  {
+    units: 1246,
+    category: 'Home & Kitchen',
+    net_sales: 3934735
+  },
+  {
+    units: 1289,
+    category: 'Fashion',
+    net_sales: 2628459
+  },
+  {
+    units: 1320,
+    category: 'Beauty',
+    net_sales: 1913955
+  },
+  {
+    units: 1684,
+    category: 'Grocery',
+    net_sales: 844374
+  }
+]
+
+=== Q8  RELATIONSHIP (customers -> orders, reverse direction): customers who never ordered, by segment ===
+[
+  {
+    _id: 'consumer',
+    customers: 15
+  }
+]
+
+=== Q9  Top 5 customers by net sales, with name and city (join back to customers) ===
+[
+  {
+    _id: 'C0121',
+    orders: 13,
+    name: 'Diya Patel',
+    city: 'Gurugram',
+    segment: 'business',
+    spend: 1380587
+  },
+  {
+    _id: 'C0096',
+    orders: 14,
+    name: 'Arjun Nair',
+    city: 'Gurugram',
+    segment: 'business',
+    spend: 1220534
+  },
+  {
+    _id: 'C0164',
+    orders: 14,
+    name: 'Zoya Bose',
+    city: 'Chennai',
+    segment: 'business',
+    spend: 1012523
+  },
+  {
+    _id: 'C0239',
+    orders: 11,
+    name: 'Ananya Khan',
+    city: 'Gurugram',
+    segment: 'business',
+    spend: 878935
+  },
+  {
+    _id: 'C0071',
+    orders: 8,
+    name: 'Isha Khan',
+    city: 'Chennai',
+    segment: 'business',
+    spend: 763727
+  }
+]
+
+=== Q10 Dates: orders and net sales per month in 2026 ===
+[
+  {
+    orders: 60,
+    month: '2026-01',
+    net_sales: 797524
+  },
+  {
+    orders: 52,
+    month: '2026-02',
+    net_sales: 1050667
+  },
+  {
+    orders: 54,
+    month: '2026-03',
+    net_sales: 1043818
+  },
+  {
+    orders: 61,
+    month: '2026-04',
+    net_sales: 1488801
+  },
+  {
+    orders: 79,
+    month: '2026-05',
+    net_sales: 1817344
+  },
+  {
+    orders: 90,
+    month: '2026-06',
+    net_sales: 1164413
+  },
+  {
+    orders: 85,
+    month: '2026-07',
+    net_sales: 2553418
+  },
+  {
+    orders: 114,
+    month: '2026-08',
+    net_sales: 2577115
+  },
+  {
+    orders: 93,
+    month: '2026-09',
+    net_sales: 2111494
+  },
+  {
+    orders: 111,
+    month: '2026-10',
+    net_sales: 4390218
+  },
+  {
+    orders: 111,
+    month: '2026-11',
+    net_sales: 2956045
+  }
+]
+
+=== Q11 Embedded array operators: average lines per order and units per order, by customer segment ===
+[
+  {
+    orders: 786,
+    segment: 'business',
+    avg_lines: 2.17,
+    avg_units: 7.35
+  },
+  {
+    orders: 640,
+    segment: 'consumer',
+    avg_lines: 2.16,
+    avg_units: 3.44
+  }
+]
+
+=== Q12 Products that were never sold (reference check in the other direction) ===
+[]
+
+=== Q13 Index in place for Q6/Q9 (orders.customer_id) ===
+[
+  '_id_',
+  'customer_id_1_order_date_-1',
+  'items.product_id_1',
+  'status_1'
+]
