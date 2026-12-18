@@ -1,0 +1,260 @@
+{
+  "assignment": 1,
+  "scope": "Independent offline audit of repository JSONL only; synthetic data; not a MongoDB execution log.",
+  "flow": {
+    "customers": {
+      "raw": 308,
+      "duplicates": 8,
+      "quarantined": 0,
+      "clean": 300,
+      "retention_pct": 97.4,
+      "rejection_reasons": {}
+    },
+    "products": {
+      "raw": 42,
+      "duplicates": 2,
+      "quarantined": 0,
+      "clean": 40,
+      "retention_pct": 95.24,
+      "rejection_reasons": {}
+    },
+    "orders": {
+      "raw": 1530,
+      "duplicates": 30,
+      "quarantined": 74,
+      "clean": 1426,
+      "retention_pct": 93.2,
+      "rejection_reasons": {
+        "discount_out_of_range": 8,
+        "future_date": 10,
+        "missing_customer_id": 6,
+        "missing_order_date": 6,
+        "quantity_not_positive": 12,
+        "unknown_customer": 18,
+        "unknown_product": 14
+      }
+    }
+  },
+  "original_cleaning_checks": 29,
+  "tests": [
+    {
+      "test": "customers: clean IDs unique",
+      "violations": 0,
+      "pass": true
+    },
+    {
+      "test": "customers: quarantine IDs unique",
+      "violations": 0,
+      "pass": true
+    },
+    {
+      "test": "customers: duplicate copies identical",
+      "violations": 0,
+      "pass": true
+    },
+    {
+      "test": "customers: clean and quarantine disjoint",
+      "violations": 0,
+      "pass": true
+    },
+    {
+      "test": "customers: raw unique IDs accounted for",
+      "violations": 0,
+      "pass": true
+    },
+    {
+      "test": "customers: reasons on quarantine",
+      "violations": 0,
+      "pass": true
+    },
+    {
+      "test": "customers: rows reconcile",
+      "violations": 0,
+      "pass": true
+    },
+    {
+      "test": "products: clean IDs unique",
+      "violations": 0,
+      "pass": true
+    },
+    {
+      "test": "products: quarantine IDs unique",
+      "violations": 0,
+      "pass": true
+    },
+    {
+      "test": "products: duplicate copies identical",
+      "violations": 0,
+      "pass": true
+    },
+    {
+      "test": "products: clean and quarantine disjoint",
+      "violations": 0,
+      "pass": true
+    },
+    {
+      "test": "products: raw unique IDs accounted for",
+      "violations": 0,
+      "pass": true
+    },
+    {
+      "test": "products: reasons on quarantine",
+      "violations": 0,
+      "pass": true
+    },
+    {
+      "test": "products: rows reconcile",
+      "violations": 0,
+      "pass": true
+    },
+    {
+      "test": "orders: clean IDs unique",
+      "violations": 0,
+      "pass": true
+    },
+    {
+      "test": "orders: quarantine IDs unique",
+      "violations": 0,
+      "pass": true
+    },
+    {
+      "test": "orders: duplicate copies identical",
+      "violations": 0,
+      "pass": true
+    },
+    {
+      "test": "orders: clean and quarantine disjoint",
+      "violations": 0,
+      "pass": true
+    },
+    {
+      "test": "orders: raw unique IDs accounted for",
+      "violations": 0,
+      "pass": true
+    },
+    {
+      "test": "orders: reasons on quarantine",
+      "violations": 0,
+      "pass": true
+    },
+    {
+      "test": "orders: rows reconcile",
+      "violations": 0,
+      "pass": true
+    },
+    {
+      "test": "customers: agrees with original log",
+      "violations": 0,
+      "pass": true
+    },
+    {
+      "test": "products: agrees with original log",
+      "violations": 0,
+      "pass": true
+    },
+    {
+      "test": "orders: agrees with original log",
+      "violations": 0,
+      "pass": true
+    },
+    {
+      "test": "orders: customer references",
+      "violations": 0,
+      "pass": true
+    },
+    {
+      "test": "customers: typed signup dates",
+      "violations": 0,
+      "pass": true
+    },
+    {
+      "test": "orders: order date type",
+      "violations": 0,
+      "pass": true
+    },
+    {
+      "test": "orders: accepted status",
+      "violations": 0,
+      "pass": true
+    },
+    {
+      "test": "products: positive price",
+      "violations": 0,
+      "pass": true
+    },
+    {
+      "test": "products: known stock nonnegative",
+      "violations": 0,
+      "pass": true
+    },
+    {
+      "test": "orders: product references",
+      "violations": 0,
+      "pass": true
+    },
+    {
+      "test": "orders: line item validity",
+      "violations": 0,
+      "pass": true
+    },
+    {
+      "test": "orders: total from line items",
+      "violations": 0,
+      "pass": true
+    }
+  ],
+  "passed": 33,
+  "failed": 0,
+  "metrics": {
+    "order_status_counts": {
+      "Cancelled": 115,
+      "Delivered": 1008,
+      "Pending": 70,
+      "Returned": 113,
+      "Shipped": 120
+    },
+    "clean_order_count": 1426,
+    "embedded_order_lines": 3087,
+    "delivered_rate": {
+      "n": 1426,
+      "events": 1008,
+      "rate_pct": 70.69,
+      "wilson_95_pct": [
+        68.27,
+        72.99
+      ]
+    },
+    "delivered_value_inr": 28948787.65,
+    "non_cancelled_non_returned_order_value_inr": 34762286.65,
+    "all_order_value_inr": 40761338.2,
+    "median_order_value_inr": 10493.15,
+    "net_order_value_by_category_inr": {
+      "Electronics": 25440764.2,
+      "Home & Kitchen": 3934734.9,
+      "Fashion": 2628458.85,
+      "Beauty": 1913954.65,
+      "Grocery": 844374.05
+    },
+    "net_order_value_by_city_inr": {
+      "Gurugram": 7133852.55,
+      "Chennai": 4834990.6,
+      "Mumbai": 4181118.85,
+      "Hyderabad": 3843474.5,
+      "Delhi": 3842968.05,
+      "Pune": 3777851.8,
+      "Kolkata": 3603262.5,
+      "Bengaluru": 3544767.8
+    }
+  },
+  "sha256": {
+    "data/raw/customers.jsonl": "6d11b2a6965f5db9dd3c2d46c33a61bd923dd56326b22c5d103de16e676d3a7a",
+    "data/clean/customers.jsonl": "12b64f3b6a8281216bedbb81ef153aec7b2bb82a0d165847f47be83431e7e287",
+    "data/rejected/customers.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data/raw/products.jsonl": "074a77b75508b4973ba7265fe76b6584b23abea5f74317aa8e9515a2ca690953",
+    "data/clean/products.jsonl": "713361e8c2917680a300f652a278931d34284aa9b2e5d1f1f5eff19b4ea37687",
+    "data/rejected/products.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data/raw/orders.jsonl": "da861e6e47b906e6f55a5063b323ef43b1bca23b49c7d8504e6351873c60b713",
+    "data/clean/orders.jsonl": "0347cdb7f7a5b7edb8b235fc70041f212dc3846a96eeb9501db23636d70c7c6b",
+    "data/rejected/orders.jsonl": "ffa70a5889696065b1a48678670da7679cfa0a3f92b3c0a4e82cb17593aed1ee"
+  }
+}
